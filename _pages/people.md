@@ -116,7 +116,7 @@ rabera{at}purdue[dot]edu
 B.Sc. in Ecology, Evolution, and Environmental Biology (2024 - Present), Purdue University, USA
 B. A. in Philosophy (2024 - Present), Purdue University, USA
 
-Alexander is an Evolutionary Biology and Philosophy undergraduate with interests in major transitions and evolutionary theory. His research in the ECSO lab involves testing the costs of evolutionary developments and inspecting the evolutionary assumptions of eukaryogenesis. 
+Alexander is an Evolutionary Biology and Philosophy undergraduate with interests in major transitions and evolutionary theory. His research in the ECSO lab involves testing the costs of evolutionary innovations and inspecting the evolutionary assumptions of eukaryogenesis. 
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
