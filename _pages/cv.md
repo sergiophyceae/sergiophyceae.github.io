@@ -43,7 +43,7 @@ horizontal: false
 
 - Postdoctoral Researcher (Jan. 2019 - Jun. 2019)
   - Advisors: Dr. Andrew J. Roger and Dr. Claudio H. Slamovits
-  - Centre for Comparative Genomics and Evolutonary Bioinformatics
+  - Centre for Comparative Genomics and Evolutionary Bioinformatics
   - Dalhousie University, Canada
 
 ## Education
