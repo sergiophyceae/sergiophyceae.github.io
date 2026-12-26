@@ -130,12 +130,12 @@ scorreag{at}purdue[dot]edu
 
 B.Sc. in Biology (2022–2026), Universidad EAFIT, Colombia
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/MeganSorensen-480.webp" width="160">
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/MeganSorensen-480.webp" width="160">
 
 **Dr. Megan Sorensen**  
 Postdoctoral Researcher
