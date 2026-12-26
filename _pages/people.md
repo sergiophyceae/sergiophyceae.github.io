@@ -26,19 +26,6 @@ Sergio is an evolutionary microbiologist and cell biologist whose main interests
 
 ## Postdoctoral Researchers
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/shahed_pic_new-480.webp" width="160">
-
-**Dr. Shahed U. A. Shazib**  
-sshazib{at}purdue[dot]edu
-
-Postdoctoral Scholar (2022-2023), The Ohio State University, USA.  
-Postdoctoral Research Fellow (2020-2022), Smith College, USA.  
-Research Professor (2017-2020), University of Ulsan, South Korea.  
-Ph.D in Biology (2011-2017), University of Ulsan, South Korea.  
-B.Sc & M.Sc in Microbiology (2006-2010), University of Chittagong, Bangladesh.
-
-Shahed is an evolutionary cell biologist. His research aims to explicate the evolution of eukaryotes, and microbial interactions through single-cell omics and phylogenetic reconstruction. At the ECSO lab, Shahed will work on the origin and evolution of eukaryotes and their organelles. See Dr. Shazib's personal website [here](https://sites.google.com/site/shaheduddinahmedshazib).
-
 <img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/dongseok_pic_new-480.webp" width="160">
 
 **Dr. Dongseok Kim**  
@@ -122,6 +109,17 @@ Alexander is an Evolutionary Biology and Philosophy undergraduate with interests
 <p>&nbsp;</p>
 
 ## Former Lab Members
+
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/shahed_pic_new-480.webp" width="160">
+
+**Dr. Shahed U. A. Shazib**  
+Postdoctoral Researcher
+sshazib{at}purdue[dot]edu
+
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 
 <img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/Sebastian-480.webp" width="160">
 
