@@ -113,7 +113,7 @@ Alexander is an Evolutionary Biology and Philosophy undergraduate with interests
 <img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/shahed_pic_new-480.webp" width="160">
 
 **Dr. Shahed U. A. Shazib**  
-Postdoctoral Researcher
+Postdoctoral Researcher  
 sshazib{at}purdue[dot]edu
 
 <p>&nbsp;</p>
