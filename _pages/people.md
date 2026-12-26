@@ -121,6 +121,8 @@ Alexander is an Evolutionary Biology and Philosophy undergraduate with interests
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
+## Former Lab Members
+
 <img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/Sebastian-480.webp" width="160">
 
 **Sebastian Correa**  
@@ -128,13 +130,12 @@ scorreag{at}purdue[dot]edu
 
 B.Sc. in Biology (2022–2026), Universidad EAFIT, Colombia
 
-Sebastian is a Biology undergraduate working as a Research Intern at the ECSO Lab. His research explores microbial ecology, particularly how extremophilic microorganisms adapt under nutrient-limited conditions. At ECSO, he studies mitochondrial proteome allocation in osmotrophic eukaryotes. He aims to deepen our fundamental understanding of cell evolution while also contributing toward solutions for pressing human health challenges.
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/MeganSorensen-480.webp" width="160">
 
 <p>&nbsp;</p>
-
-## Former Lab Members
-
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/MeganSorensen-480.webp" width="160">
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 
 **Dr. Megan Sorensen**  
 Postdoctoral Researcher
