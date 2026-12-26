@@ -11,7 +11,7 @@ horizontal: false
 
 ## Principal Investigator
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/profile_pic.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/profile_pic-480.webp" width="160">
 
 **Dr. Sergio Muñoz-Gómez**  
 samunozg{at}purdue[dot]edu
@@ -26,7 +26,7 @@ Sergio is an evolutionary microbiologist and cell biologist whose main interests
 
 ## Postdoctoral Researchers
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/shahed_pic_new.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/shahed_pic_new-480.webp" width="160">
 
 **Dr. Shahed U. A. Shazib**  
 sshazib{at}purdue[dot]edu
@@ -39,7 +39,7 @@ B.Sc & M.Sc in Microbiology (2006-2010), University of Chittagong, Bangladesh.
 
 Shahed is an evolutionary cell biologist. His research aims to explicate the evolution of eukaryotes, and microbial interactions through single-cell omics and phylogenetic reconstruction. At the ECSO lab, Shahed will work on the origin and evolution of eukaryotes and their organelles. See Dr. Shazib's personal website [here](https://sites.google.com/site/shaheduddinahmedshazib).
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/dongseok_pic_new.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/dongseok_pic_new-480.webp" width="160">
 
 **Dr. Dongseok Kim**  
 kim4472{at}purdue[dot]edu
@@ -49,7 +49,7 @@ B.Sc. in Biological Sciences and Computer Engineering (2010-2017), University of
 
 Dongseok is an evolutionary biologist with a primary focus on unraveling the evolutionary questions of eukaryotic cells. His research encompasses a wide range of techniques, including genomics and various wet laboratory experiments, all aimed at addressing fundamental questions related to the origin of life and the evolution of complex cellular structures. See Dr. Kim’s CV [here](https://ecsolab.com/assets/pdf/cv_dongseokkim_2023-09-01.pdf).
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/SandraGomezGutierrez.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/SandraGomezGutierrez-480.webp" width="160">
 
 **Dr. Sandra Gomez Gutierrez**  
 sgomezgu{at}purdue[dot]edu
@@ -61,7 +61,7 @@ Sandra is a plant pathologist and computational biologist with a primary interes
 
 ## Graduate Students
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/EllaStone.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/EllaStone-480.webp" width="160">
 
 **Ella Stone, B.Sc.**  
 egstone{at}purdue[dot]edu
@@ -72,7 +72,7 @@ Ella is a microbiologist whose research focuses on the costs and benefits of pha
 
 <p>&nbsp;</p>
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/Betsy_2.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/Betsy_2-480.webp" width="160">
 
 **Betsy Varghese, B.Sc.**  
 bvarghe{at}purdue[dot]edu
@@ -83,7 +83,7 @@ Ivy Tech Community College (2021 - 2022)
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/Joey.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/Joey-480.webp" width="160">
 
 **Joey Jen, M.Sc.**  
 jen10{at}purdue[dot]edu
@@ -98,7 +98,7 @@ Our life evolves like species evolve across the landscape of fitness. There are
 
 ## Undergraduate Students
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/AllisonClark.png" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/AllisonClark-480.webp" width="160">
 
 **Allison Clark**  
 clark870{at}purdue[dot]edu
@@ -108,7 +108,7 @@ Purdue University (2024 - Present)
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/AlexanderRaber.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/AlexanderRaber-480.webp" width="160">
 
 **Alexander Whitaker Raber**  
 rabera{at}purdue[dot]edu
@@ -121,7 +121,7 @@ Alexander is an Evolutionary Biology and Philosophy undergraduate with interests
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/Sebastian.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/Sebastian-480.webp" width="160">
 
 **Sebastian Correa**  
 scorreag{at}purdue[dot]edu
@@ -134,7 +134,7 @@ Sebastian is a Biology undergraduate working as a Research Intern at the ECSO La
 
 ## Former Lab Members
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/MeganSorensen.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/MeganSorensen-480.webp" width="160">
 
 **Dr. Megan Sorensen**  
 Postdoctoral Researcher
@@ -144,7 +144,7 @@ Postdoctoral Researcher
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/MatheusSanitaLima.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/MatheusSanitaLima-480.webp" width="160">
 
 **Matheus Sanita Lima, M.Sc.**  
 Visiting Ph.D. Student  
@@ -155,7 +155,7 @@ msanital{at}purdue[dot]edu
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/oakley_2.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/oakley_2-480.webp" width="160">
 
 **Oakley Harrison, B.Sc.**  
 Undergraduate Student  
@@ -166,7 +166,7 @@ oaharris{at}purdue[dot]edu
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/penelope_2.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/penelope_2-480.webp" width="160">
 
 **Penelope Vu, M.Sc.**  
 Research Technician  
@@ -177,7 +177,7 @@ vu22{at}purdue[dot]edu
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/konrad_pic_new.jpg" width="160">
+<img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/konrad_pic_new-480.webp" width="160">
 
 **Konrad Schwartz, B.Sc.**  
 Research Technician  

@@ -16,7 +16,7 @@ If you are interested in joining the lab as a graduate student or postdoc and ha
 
 ---
 
-Whether you are an undergraduate student, graduate student, or postdoctoral researcher, there are many opporunities to fund your research, training, and career. Take advantage of them! I am happy to work with you on putting together applications for these funding opportunities.
+Whether you are an undergraduate student, graduate student, or postdoctoral researcher, there are many opportunities to fund your research, training, and career. Take advantage of them! I am happy to work with you on putting together applications for these funding opportunities.
 
 ## Postdoctoral Fellowships
 

@@ -2,7 +2,7 @@
 layout: page
 title: Data
 permalink: /data/
-description: Here you can find data associated ith some of our published articles.
+description: Here you can find data associated with some of our published articles.
 nav: true
 nav_order: 5
 display_categories: [work, fun]
