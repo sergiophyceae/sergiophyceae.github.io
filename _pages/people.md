@@ -126,7 +126,7 @@ Alexander is an Evolutionary Biology and Philosophy undergraduate with interests
 <img align="left" style="float: left; padding: 10px 10px 10px 10px;" src="/assets/img/Sebastian-480.webp" width="160">
 
 **Sebastian Correa**  
-Visiting Undergraduate Student
+Visiting Undergraduate Student  
 scorreag{at}purdue[dot]edu
 
 <p>&nbsp;</p>
