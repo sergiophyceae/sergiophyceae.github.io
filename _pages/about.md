@@ -17,15 +17,19 @@ announcements:
 </p>
 <!-- <br> -->
 
-Welcome to the **Evolution of Cells, Symbionts, and Organelles** Lab website! We are located in the [Department of Biological Sciences](https://www.bio.purdue.edu/) at [Purdue University](https://www.purdue.edu/) (IN, USA). We are part of the [Ecology and Evolutionary Biology Research Area](https://www.bio.purdue.edu/ecology/) and the [Center for Plant Biology](https://ag.purdue.edu/cpb/). One of the central questions that drive our research is ‘**How does cellular complexity increase?**’ Our research thus focuses on **major transitions in cell evolution**. Two of the immediate interests of the lab are (1) the **origin of eukaryotes and their mitochondria**, and (2) the **origin and function of purple photosymbioses**.
+Welcome to the **Evolution of Cells, Symbionts, and Organelles** Lab website! We are located in the [Department of Biological Sciences](https://www.bio.purdue.edu/) at [Purdue University](https://www.purdue.edu/) (IN, USA). We are part of the [Ecology and Evolutionary Biology Research Area](https://www.bio.purdue.edu/ecology/) and the [Center for Plant Biology](https://ag.purdue.edu/cpb/). 
 
-Some of the questions we are tackling include:
+One of our main scientific concerns is **how cellular complexity increases** and unravelling the driving forces responsible for the **origin of major innovations and transitions in cell evolution**.
+
+We employ an **evolutionary cell physiological** approach to investigate these, and other, research questions:
 
 - What was the nature of the mitochondrial ancestor?
 - What was the genetic contribution of the mitochondrial ancestor to eukaryotes?
 - How did mitochondria affect the physiology and evolution of eukaryotes?
-- What are the mechanistic bases of purple photosymbioses?
-- How have purple photosymbioses evolved?
+- What are the costs and benefits of major cellular innovations?
+- What were the selective pressures that drive the origin of major cellular innovations?
+- What new constraints were imposed by major evolutionary transitions?
+- How does physiology constrain evolutionary trajectories?
 
 See our research [here](https://ecsolab.com/research/) to learn more.
 
