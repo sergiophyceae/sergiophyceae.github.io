@@ -31,4 +31,6 @@ samunozg{at}purdue[dot]edu
  [www.ecsolab.com](https://www.ecsolab.com)  
  Phone: +1 765 494 6384
 
-<script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=MMB0McJTl30Els1m_-eE9J2wieOpZePoxG6ilPYPpow&cl=ffffff&w=300"></script>
+<p align="center">
+<a href="https://info.flagcounter.com/V3hj"><img src="https://s05.flagcounter.com/map/V3hj/size_s/txt_000000/border_CCCCCC/pageviews_0/viewers_0/flags_0/" alt="Map of visitor countries (Flag Counter)" width="300"></a>
+</p>
