@@ -19,7 +19,7 @@ announcements:
 
 Welcome to the **Evolution of Cells, Symbionts, and Organelles** Lab website! We are located in the [Department of Biological Sciences](https://www.bio.purdue.edu/) at [Purdue University](https://www.purdue.edu/) (IN, USA). We are part of the [Ecology and Evolutionary Biology Research Area](https://www.bio.purdue.edu/ecology/) and the [Center for Plant Biology](https://ag.purdue.edu/cpb/). 
 
-One of our main scientific pertains to the causes and consequences for the **origin of major innovations and transitions in cell evolution** to ultimately understand how cellular complexity increases in evolution.
+One of our main scientific interests pertains to the causes and consequences for the **origin of major innovations and transitions in cell evolution**. We want to ultimately understand **how cellular complexity increases in evolution**.
 
 We employ an **evolutionary cell physiological** approach to investigate these, and other, research questions:
 
